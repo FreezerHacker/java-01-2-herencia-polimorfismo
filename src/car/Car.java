@@ -1,3 +1,4 @@
+package car;
 public class Car {
 
 
@@ -10,6 +11,16 @@ public class Car {
 
         this.power = power;
 
+
+    }
+
+    public static void brake() {
+        System.out.println("El veehicle esta frenant");
+    }
+
+        public void accelerate() {
+
+        System.out.println("El vehicle esta accelerant");
 
     }
 
